@@ -29,11 +29,6 @@ jobs:
             -o "$env:RUNNER_TEMP/publish/TinyWatcher"
           if ($LASTEXITCODE -ne 0) { throw 'dotnet publish failed' }
 
-      - name: Verify ffmpeg
-        shell: pwsh
-        run: |
-          if (-not (Test-Path "$env:RUNNER_TEMP/publish/TinyWatcher/ffmpeg.exe")) { throw 'ffmpeg.exe is missing from the publish output' }
-
       - name: Package
         shell: pwsh
         run: |

@@ -41,7 +41,7 @@ Requires the .NET 9 SDK on Windows x64.
 dotnet publish TinyWatcher/TinyWatcher.csproj -c Release -o publish
 ```
 
-The output is a self-contained `TinyWatcher.exe` with `ffmpeg.exe` beside it; no .NET installation is needed to run it.
+The output is a single self-contained `TinyWatcher.exe`; no .NET installation is needed to run it. `ffmpeg.exe` is embedded in it and extracted next to it on first start.
 
 ## Portability
 
