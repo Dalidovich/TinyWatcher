@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="docs/icon.png" alt="TinyWatcher icon" width="128">
+</p>
+
 # TinyWatcher
 
 A Windows console app that records a rectangular area of the screen to an MP4 file. Press a global hotkey, drag a rectangle, press the hotkey again — the video is saved and copied to the clipboard. It is meant to be as quick as taking a screenshot with `Win+Shift+S`, with no scenes or sources to set up.
